@@ -1,0 +1,7 @@
+﻿relationship,correlation_value
+price vs points (pearson),0.34895031887279127
+alcohol vs points (pearson),0.011586506936920205
+province vs price (eta²),0.054769923871327966
+province vs points (eta²),0.09348924576619055
+variety vs price (eta²),0.07315306542051127
+variety vs points (eta²),0.113971177743573
